@@ -1,45 +1,45 @@
 {
-  "version": "4.29.1",
-  "toolchainVersion": "3.0.0-denext.46",
+  "version": "4.30.0",
+  "toolchainVersion": "3.0.0-denext.47",
   "systems": {
     "x86_64-linux": {
       "denext": {
-        "url": "https://github.com/Brainwires/denext/releases/download/v4.29.1/denext-x86_64-unknown-linux-gnu.tar.gz",
-        "hash": "sha256-IR3NCjx6PLVbB5iDApNnKIPj6Zi3GaHM2xeVmBwKlLU="
+        "url": "https://github.com/Brainwires/denext/releases/download/v4.30.0/denext-x86_64-unknown-linux-gnu.tar.gz",
+        "hash": "sha256-mz6Jtr/2iWVfecjUl4nYQdcEIAGJpPhFu0t/4lVz2Uo="
       },
       "toolchain": {
-        "url": "https://github.com/Brainwires/deno/releases/download/denext-runtime-v3.0.0-denext.46/deno-cli-3.0.0-denext.46-x86_64-unknown-linux-gnu.zip",
-        "hash": "sha256-4cqVVous5GhGxHBgl8YijrHsRgBVTiHmNBJxuLfWq/E="
+        "url": "https://github.com/Brainwires/deno/releases/download/denext-runtime-v3.0.0-denext.47/deno-cli-3.0.0-denext.47-x86_64-unknown-linux-gnu.zip",
+        "hash": "sha256-MUvoaMJJ93cNMjwWlW1hZkeGFAipuuPQdyDD+goGv3U="
       }
     },
     "aarch64-linux": {
       "denext": {
-        "url": "https://github.com/Brainwires/denext/releases/download/v4.29.1/denext-aarch64-unknown-linux-gnu.tar.gz",
-        "hash": "sha256-+b9jktHT0jDRG3W1oJ+htkHFNhzdzfpbALD+qDlTBKo="
+        "url": "https://github.com/Brainwires/denext/releases/download/v4.30.0/denext-aarch64-unknown-linux-gnu.tar.gz",
+        "hash": "sha256-DhHrcFWGgJ2++E36ek35HZvBcPT6k9D02nAPP91djkI="
       },
       "toolchain": {
-        "url": "https://github.com/Brainwires/deno/releases/download/denext-runtime-v3.0.0-denext.46/deno-cli-3.0.0-denext.46-aarch64-unknown-linux-gnu.zip",
-        "hash": "sha256-TGvTVFhvKIUCZpjD2dn1Suj7J399mzRsQwvRavQ6dek="
+        "url": "https://github.com/Brainwires/deno/releases/download/denext-runtime-v3.0.0-denext.47/deno-cli-3.0.0-denext.47-aarch64-unknown-linux-gnu.zip",
+        "hash": "sha256-+BunBaPCWZDD1I6z+rl8GlV9f92/X8aZbqkNtQnTLrQ="
       }
     },
     "x86_64-darwin": {
       "denext": {
-        "url": "https://github.com/Brainwires/denext/releases/download/v4.29.1/denext-x86_64-apple-darwin.tar.gz",
-        "hash": "sha256-CB9r1iyUZcb5Poz7DjckpstZfQe5ryo1URT75HahM48="
+        "url": "https://github.com/Brainwires/denext/releases/download/v4.30.0/denext-x86_64-apple-darwin.tar.gz",
+        "hash": "sha256-HrQi5JHhl9K/tvw4x/VN31y68hXHlwAjE+88zvIoJAU="
       },
       "toolchain": {
-        "url": "https://github.com/Brainwires/deno/releases/download/denext-runtime-v3.0.0-denext.46/deno-cli-3.0.0-denext.46-x86_64-apple-darwin.zip",
-        "hash": "sha256-ECpKnlmDedeuRrSfFtkUjBnabcqXKhLTROSUfcTW4yk="
+        "url": "https://github.com/Brainwires/deno/releases/download/denext-runtime-v3.0.0-denext.47/deno-cli-3.0.0-denext.47-x86_64-apple-darwin.zip",
+        "hash": "sha256-Wgp2UONAMlkMyUTXCUbd9imM1xygeN20pcJpAw6932M="
       }
     },
     "aarch64-darwin": {
       "denext": {
-        "url": "https://github.com/Brainwires/denext/releases/download/v4.29.1/denext-aarch64-apple-darwin.tar.gz",
-        "hash": "sha256-lma2Hn94Hepsf8kFP7V4Vi8nmtINajwqQAlVDMVIPr4="
+        "url": "https://github.com/Brainwires/denext/releases/download/v4.30.0/denext-aarch64-apple-darwin.tar.gz",
+        "hash": "sha256-egenVEyAGLJRV02TYr5PURhZ8SvuEcv9A8RY4NJvy9E="
       },
       "toolchain": {
-        "url": "https://github.com/Brainwires/deno/releases/download/denext-runtime-v3.0.0-denext.46/deno-cli-3.0.0-denext.46-aarch64-apple-darwin.zip",
-        "hash": "sha256-rdyE9FgCHkDkrd9Dx6MVpWZVHp/9r5pqvlIqYtO9oPo="
+        "url": "https://github.com/Brainwires/deno/releases/download/denext-runtime-v3.0.0-denext.47/deno-cli-3.0.0-denext.47-aarch64-apple-darwin.zip",
+        "hash": "sha256-J1Hq0J/J6P8G5xxoeL0ehPv9S3M5yeFBg6OSjhajgoE="
       }
     }
   }
